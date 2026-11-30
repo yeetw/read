@@ -752,26 +752,34 @@ li > a:hover {
   font-family: 'Huninn', sans-serif;
   color: #666666 ;
 }
+$starred-book-color: #c2a89b;
+
 li > a > strong {
   font-weight: 400;
   font-family: 'Huninn', sans-serif;
-  color: #c2a89b;
+  color: $starred-book-color;
 }
 li > a > strong:hover {
   font-family: 'Huninn', sans-serif;
-  color: #c2a89b;
+  color: $starred-book-color;
 }
 li > a.no-isbn {
   color: #666;
 }
 
-// Combined finished and unfinished book list
+// Book list color notes
+.reading-journey-note,
 .all-books-note {
   margin: 0 0 8px;
   font-size: 0.875rem;
   text-align: center;
 }
 
+.reading-journey-note {
+  color: $starred-book-color;
+}
+
+// Combined finished and unfinished book list
 .all-books-list .all-books__item > a,
 .all-books-list .all-books__item > a:hover,
 .all-books-list .all-books__item > a > strong,
