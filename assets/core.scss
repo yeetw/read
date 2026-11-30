@@ -776,6 +776,8 @@ li > a.no-isbn {
 }
 
 .reading-journey-note {
+  // Offset the top margin of the first visible year heading.
+  margin-bottom: -0.5rem;
   color: $starred-book-color;
 }
 
