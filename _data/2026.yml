@@ -35,6 +35,15 @@
   pending: true
   comment: 作者在紐約市首席法醫辦公室擔任死亡調查員
 
+- name: 在夜空中綻放星星
+  author: 窪美澄
+  country: 日本
+  category: "861"
+  date: 2026/11/30
+  isbn: 9789573340393
+  finished: false
+  comment: 由五篇關於背叛、失戀、死亡、別離、孤獨的痛楚故事組成，譯者是王蘊潔，「但是，無論再怎麼痛苦，只要活著，就會有好事發生。」
+
 - name: 我們的世代
   author: 瀨尾麻衣子
   country: 日本
@@ -51,7 +60,7 @@
   date: 2026/11/30
   isbn: 9789863446248
   finished: false
-  comment: 2019 年出版，和想像不太一樣的奇幻小說，譯者是丁世佳
+  comment: 2019 年出版，和預期不同的奇幻小說，譯者是丁世佳
 
 - name: 一切都在此時此刻
   author: 顧玉玲
