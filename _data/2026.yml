@@ -35,6 +35,15 @@
   pending: true
   comment: 作者在紐約市首席法醫辦公室擔任死亡調查員
 
+- name: 一切都在此時此刻
+  author: 顧玉玲
+  country: 臺灣
+  category: "555"
+  date: 2026/11/30
+  isbn: 9789863877554
+  star: true
+  comment: 這本記錄了因為工傷改變了人生的真實故事，作者文筆很好把沉重黑暗的心境寫的細膩真切好讀，書中用字別致又貼切，「可是你不說痛，我就失去學習如何善待你的機會了。」
+
 - name: 歡迎光臨休南洞書店
   author: 黃寶凜
   country: 南韓
