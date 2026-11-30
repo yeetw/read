@@ -35,6 +35,15 @@
   pending: true
   comment: 作者在紐約市首席法醫辦公室擔任死亡調查員
 
+- name: 我們的世代
+  author: 瀨尾麻衣子
+  country: 日本
+  category: "861"
+  date: 2026/11/30
+  isbn: 9786264341820
+  finished: false
+  comment: 因為看過作者的《接棒家族》借的，寫於新冠疫情後的小說，「但我還是有很長一段時間沒加入團體生活，要我跟其他人一起共事做些什麼，這對我來說形同是未知世界。」
+
 - name: 致我所愛之人。
   author: 東直子
   country: 日本
