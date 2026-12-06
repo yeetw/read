@@ -35,6 +35,15 @@
   pending: true
   comment: 作者在紐約市首席法醫辦公室擔任死亡調查員
 
+- name: 什麼都能外送！
+  author: 今夏永
+  country: 南韓
+  category: "489"
+  date: 2026/12/06
+  isbn: 9789571475141
+  finished: false
+  comment: 作者實際從事平臺勞動工作的紀錄，「人們不斷追求效率和技術發展，以更少的管理者進行更多控制。」
+
 - name: 你好，身為魔女的我，被心上人委託製作迷情藥
   series: １
   author: 六つ花えいこ
