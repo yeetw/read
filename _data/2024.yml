@@ -129,6 +129,14 @@
   comment: 譯者是韓絜光，「生活不容易，但你是被愛的。」
   star: true
 
+- name: 美麗由此誕生
+  author: MEGUMI
+  country: 日本
+  date: 2024/09/03
+  isbn: 9786267406793
+  category: "425"
+  comment: 獲得許多保養美容商品的資訊，從臉部皮膚到體態都需要費心照顧，成為看起來好親近的人也會吸引好運
+
 - name: 為什麼吃蛋糕、看電影、去了健身房，都還是好不起來
   author: 精神科醫師 Sidow
   country: 日本
@@ -137,14 +145,6 @@
   category: "176.54"
   comment: 壓力分為物理跟心理的，物理可以避免（例如太冷、太吵、太亮），心理可以藉由消除的方法減少累積的壓力
   pending: true
-
-- name: 美麗由此誕生
-  author: MEGUMI
-  country: 日本
-  date: 2024/09/03
-  isbn: 9786267406793
-  category: "425"
-  comment: 獲得許多保養美容商品的資訊，從臉部皮膚到體態都需要費心照顧，成為看起來好親近的人也會吸引好運
 
 - name: 柚子醫師雞婆診療室
   author: 陳木榮
@@ -648,14 +648,6 @@
   date: 2024/04/15
   comment: 寫作者身為牙醫師的看診故事，文字有種中生代熟齡感
 
-- name: 愛的手札：給我的女兒們
-  author: 井村和清
-  country: 日本
-  isbn: 9789861760643
-  category: "856.908"
-  date: 2024/04/07
-  comment: 親情流露的文字，感受到作者對女兒的愛很深
-  
 - name: 父親這回事：我們的迷惘與驚奇
   author: 黃哲斌
   country: 臺灣
@@ -664,6 +656,14 @@
   star: true
   date: 2024/04/13
   comment: 成熟的大叔感，近 40 歲成為二寶爸的新世界紀錄，有迷惘不安也有喜悅驚奇
+
+- name: 愛的手札：給我的女兒們
+  author: 井村和清
+  country: 日本
+  isbn: 9789861760643
+  category: "856.908"
+  date: 2024/04/07
+  comment: 親情流露的文字，感受到作者對女兒的愛很深
 
 - name: 那些死亡教我如何活
   author: 特掃隊長
@@ -730,6 +730,15 @@
   date: 2024/03/24
   comment: 休息一下暫離職場也沒關係，感受到作者想傳遞的温暖訊息😊
 
+- name: 我當 AV 女優的那些年
+  series: １－３
+  author: 峰奈由果
+  country: 日本
+  isbn: 9786269717286
+  category: "544.767"
+  date: 2024/03/24
+  comment: 日本前 AV 女優用漫畫的方式紀錄心情和工作樣態，滿有趣的視角
+
 - name: 微調一下！你也能是職場人才
   author: 小林弘幸
   country: 日本
@@ -745,15 +754,6 @@
   category: "544.5931"
   date: 2024/03/21
   comment: 感覺自己哪一步沒踩穩就會掉落成貧困的警示故事⚠️
-
-- name: 我當 AV 女優的那些年
-  series: １－３
-  author: 峰奈由果
-  country: 日本
-  isbn: 9786269717286
-  category: "544.767"
-  date: 2024/03/24
-  comment: 日本前 AV 女優用漫畫的方式紀錄心情和工作樣態，滿有趣的視角
 
 - name: 那一天，憂鬱症找上了我
   author: 金正源
