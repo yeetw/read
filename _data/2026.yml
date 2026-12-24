@@ -8,6 +8,24 @@
   star: true
   pending: true
 
+- name: 我們最快樂：Hygge，向全世界最幸福的丹麥人學過生活
+  author: Meik Wiking
+  country: 丹麥
+  category: "177"
+  date: 2026/12/24
+  isbn: 9786267149331
+  finished: false
+  comment: 對丹麥的文化和生活比較沒有共鳴，「丹麥人的幸福指數之所以如此高，是因為我們的福利制度可以降低人民的風險、不確定性以及焦慮感，進而預防憂鬱。」
+
+- name: 大人只知道部分的世界：寫給年輕的你
+  author: 李惠貞
+  country: 臺灣
+  category: "192"
+  date: 2026/12/24
+  isbn: 9789860604689
+  finished: false
+  comment: 覺得三十幾歲的我好像不夠年輕了，「只有當一個人是喜悅平和的時候，才有可能為自己或他人做出正確的判斷，也才會吸引他人靠近。」
+
 - name: 邁步向前直到綻放吧！
   author: 小林賢伍
   country: 日本
