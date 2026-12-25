@@ -8,6 +8,15 @@
   star: true
   pending: true
 
+- name: 微物之神
+  author: Arundhati Roy
+  country: 印度
+  category: "863.57"
+  date: 2026/12/25
+  isbn: 4711225316970
+  finished: false
+  comment: 1997 年出版，獲得同年英國布克獎，很少讀印度文學不太習慣🇮🇳
+
 - name: 我們最快樂：Hygge，向全世界最幸福的丹麥人學過生活
   author: Meik Wiking
   country: 丹麥
