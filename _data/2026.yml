@@ -8,6 +8,15 @@
   star: true
   pending: true
 
+- name: 禁忌之子
+  author: 山口未櫻
+  country: 日本
+  category: "861"
+  date: 2026/12/29
+  isbn: 9786267609958
+  finished: false
+  comment: 作者是醫師兼小說家，獲得很多獎的作品，但我對推理故事比較還好
+
 - name: 餘命一年買男人
   author: 吉川都里子
   country: 日本
