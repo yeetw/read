@@ -8,6 +8,15 @@
   star: true
   pending: true
 
+- name: 只有屍體不會說謊
+  author: Barbara Butcher
+  country: 美國
+  category: "585.8"
+  date: 2026/12/30
+  isbn: 9786264020336
+  finished: false
+  comment: 寫作者成為法醫調查員的經歷，有很多真實案例，命案現場覺得太過寫實所以讀不完
+
 - name: 禁忌之子
   author: 山口未櫻
   country: 日本
