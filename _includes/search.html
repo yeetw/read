@@ -29,8 +29,14 @@
 
     const rawTokens = normalizedFilter === '' ? [] : tokenizeSearch(normalizedFilter);
     const supportedFields = new Set(['author', 'country', 'year', 'category']);
+    const starTokens = new Set(['star:true', 'star', '⭐', '⭐️']);
+    const hasStarFilter = rawTokens.some(token => starTokens.has(token));
 
     const searchTerms = rawTokens.map((token) => {
+      /* In "2026 star", match the reading year, not digits in an ISBN or comment. */
+      if (hasStarFilter && /^\d{4}$/.test(token)) {
+        return { field: 'year', value: token };
+      }
       const separatorIndex = token.indexOf(':');
       if (separatorIndex > 0) {
         const field = token.slice(0, separatorIndex);
@@ -42,7 +48,11 @@
       return { field: 'all', value: token };
     }).filter((term) => term.value !== '');
 
-    const isStarToken = (token) => token === 'star' || token === '⭐' || token === '⭐️';
+    const starredLink = document.getElementById('starred-books-link');
+    if (starredLink) {
+      const year = normalizedFilter.match(/^(?:year:)?(\d{4})$/);
+      starredLink.href = year ? `?q=year:${year[1]}+star:true` : '?q=star:true';
+    }
 
     const matchesAllTerms = (li, terms, year) => {
       if (terms.length === 0) {
@@ -73,7 +83,7 @@
       const searchableFields = [name, author, country, comment, isbn, date, fieldValues.year];
 
       return terms.every((term) => {
-        if (term.field === 'all' && isStarToken(term.value)) {
+        if (term.field === 'all' && starTokens.has(term.value)) {
           return isStarred;
         }
         if (term.field === 'category') {
@@ -185,6 +195,18 @@
     fitSearchPlaceholder();
     document.fonts.ready.then(fitSearchPlaceholder);
 
+    const updateSearch = () => {
+      const query = inputEle.value.trim();
+      searchBookList(query);
+      const url = new URL(window.location.href);
+      if (query) {
+        url.searchParams.set('q', query);
+      } else {
+        url.searchParams.delete('q');
+      }
+      window.history.replaceState(window.history.state, '', url);
+    };
+
     searchButton.addEventListener('click', (e) => {
       const isExpanded = searchEle.classList.contains('search--expanded');
       if (!isExpanded) {
@@ -193,15 +215,13 @@
         closeIcon.style.display = 'block';
       } else {
         inputEle.value = '';
-        searchBookList('');
+        updateSearch();
         searchIcon.style.display = 'block';
         closeIcon.style.display = 'none';
       }
       searchEle.classList.toggle('search--expanded');
     });
-    inputEle.addEventListener('input', (e) => {
-      searchBookList(e.target.value);
-    });
+    inputEle.addEventListener('input', updateSearch);
 
     const params = new URLSearchParams(window.location.search);
     const q = params.get('q');

@@ -67,11 +67,8 @@
         document.getElementById('searchButton').click();
       }
       input.value = link.dataset.filter;
-      searchBookList(input.value);
+      input.dispatchEvent(new Event('input'));
       input.focus({ preventScroll: true });
-      var url = new URL(window.location.href);
-      url.searchParams.set('q', input.value);
-      window.history.replaceState(null, '', url);
     });
   });
 })();

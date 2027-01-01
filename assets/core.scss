@@ -779,6 +779,14 @@ li > a.no-isbn {
   // Offset the top margin of the first visible year heading.
   margin-bottom: -0.5rem;
   color: $starred-book-color;
+
+  a {
+    border-bottom-color: currentColor;
+
+    &:hover {
+      color: darken($starred-book-color, 20%);
+    }
+  }
 }
 
 // Combined finished and unfinished book list
