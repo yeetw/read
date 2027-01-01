@@ -8,6 +8,15 @@
   star: true
   pending: true
 
+- name: 好好生活 慢慢相遇
+  author: 黃山料
+  country: 臺灣
+  category: "177"
+  date: 2026/12/31
+  isbn: 9789576585302
+  finished: false
+  comment: 蚓咖啡聖誕交換禮物換到的，第一次認真翻黃山料的書，覺得作者既要說故事又穿插傳達人生觀好混亂...我不是他的讀者
+
 - name: 只有屍體不會說謊
   author: Barbara Butcher
   country: 美國
